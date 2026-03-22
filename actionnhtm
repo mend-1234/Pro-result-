@@ -1,0 +1,10 @@
+<DOCTYPE html>
+<htlm lang="en"> 
+    <head>
+        <meta charset="UTF-8"/>
+        <title>simple loging page</title>
+    </head>
+    <body>
+        <H2>login form</H2>
+        <form action="welcome.html" method="post">
+            
